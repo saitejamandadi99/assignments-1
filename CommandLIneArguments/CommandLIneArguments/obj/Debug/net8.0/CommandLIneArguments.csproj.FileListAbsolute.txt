@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\bin\Debug\net8.0\CommandLIneArguments.exe
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\bin\Debug\net8.0\CommandLIneArguments.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\bin\Debug\net8.0\CommandLIneArguments.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\bin\Debug\net8.0\CommandLIneArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\bin\Debug\net8.0\CommandLIneArguments.pdb
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\refint\CommandLIneArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.pdb
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\CommandLIneArguments.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\CommandLIneArguments\CommandLIneArguments\obj\Debug\net8.0\ref\CommandLIneArguments.dll

@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\bin\Debug\net8.0\OOPs_array.exe
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\bin\Debug\net8.0\OOPs_array.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\bin\Debug\net8.0\OOPs_array.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\bin\Debug\net8.0\OOPs_array.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\bin\Debug\net8.0\OOPs_array.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\refint\OOPs_array.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\OOPs_array.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\OOPs_array\obj\Debug\net8.0\ref\OOPs_array.dll

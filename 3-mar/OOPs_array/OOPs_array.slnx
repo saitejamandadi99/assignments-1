@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Enums/Enums.csproj" />
+  <Project Path="OOPs_array/OOPs_array.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "QLi+/rw4UYM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Kshatriya\\source\\repos\\Assignments\\day-1\\PrimeNumber\\PrimeNumber\\PrimeNumber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kshatriya\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}

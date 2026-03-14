@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\bin\Debug\net8.0\LoopTest.exe
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\bin\Debug\net8.0\LoopTest.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\bin\Debug\net8.0\LoopTest.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\bin\Debug\net8.0\LoopTest.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\bin\Debug\net8.0\LoopTest.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\refint\LoopTest.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\LoopTest.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\LoopTest\LoopTest\obj\Debug\net8.0\ref\LoopTest.dll

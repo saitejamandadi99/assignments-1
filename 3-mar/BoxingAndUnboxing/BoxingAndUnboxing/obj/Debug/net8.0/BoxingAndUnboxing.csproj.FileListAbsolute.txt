@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\bin\Debug\net8.0\BoxingAndUnboxing.exe
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\bin\Debug\net8.0\BoxingAndUnboxing.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\bin\Debug\net8.0\BoxingAndUnboxing.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\bin\Debug\net8.0\BoxingAndUnboxing.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\bin\Debug\net8.0\BoxingAndUnboxing.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\refint\BoxingAndUnboxing.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\BoxingAndUnboxing.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\BoxingAndUnboxing\BoxingAndUnboxing\obj\Debug\net8.0\ref\BoxingAndUnboxing.dll

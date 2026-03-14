@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PrimeNumber": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\bin\Debug\net8.0\CommandLineArguments.exe
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\bin\Debug\net8.0\CommandLineArguments.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\bin\Debug\net8.0\CommandLineArguments.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\bin\Debug\net8.0\CommandLineArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\bin\Debug\net8.0\CommandLineArguments.pdb
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\refint\CommandLineArguments.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.pdb
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\CommandLineArguments.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\CommandLineArguments\CommandLineArguments\obj\Debug\net8.0\ref\CommandLineArguments.dll

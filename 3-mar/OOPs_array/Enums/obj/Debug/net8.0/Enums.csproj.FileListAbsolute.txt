@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\bin\Debug\net8.0\Enums.exe
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\bin\Debug\net8.0\Enums.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\bin\Debug\net8.0\Enums.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\bin\Debug\net8.0\Enums.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\bin\Debug\net8.0\Enums.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\refint\Enums.dll
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.pdb
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\Enums.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\3-mar\OOPs_array\Enums\obj\Debug\net8.0\ref\Enums.dll

@@ -1,0 +1,14 @@
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\bin\Debug\net8.0\PalindromeString.exe
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\bin\Debug\net8.0\PalindromeString.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\bin\Debug\net8.0\PalindromeString.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\bin\Debug\net8.0\PalindromeString.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\bin\Debug\net8.0\PalindromeString.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\refint\PalindromeString.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\PalindromeString.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-2\PalindromeString\PalindromeString\obj\Debug\net8.0\ref\PalindromeString.dll

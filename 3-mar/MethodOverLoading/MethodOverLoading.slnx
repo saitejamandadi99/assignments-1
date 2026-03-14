@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConstructorOverLoading/ConstructorOverLoading.csproj" />
+  <Project Path="MethodOverLoading/MethodOverLoading.csproj" />
+</Solution>

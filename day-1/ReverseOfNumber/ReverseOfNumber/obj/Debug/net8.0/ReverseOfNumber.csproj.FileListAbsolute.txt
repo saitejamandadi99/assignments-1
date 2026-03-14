@@ -1,0 +1,28 @@
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.exe
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.pdb
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\refint\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.pdb
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\feb 26\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ref\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.exe
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.deps.json
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.runtimeconfig.json
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\bin\Debug\net8.0\ReverseOfNumber.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.AssemblyInfoInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.AssemblyInfo.cs
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.csproj.CoreCompileInputs.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\refint\ReverseOfNumber.dll
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.pdb
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ReverseOfNumber.genruntimeconfig.cache
+C:\Users\Kshatriya\source\repos\Assignments\day-1\ReverseOfNumber\ReverseOfNumber\obj\Debug\net8.0\ref\ReverseOfNumber.dll
